@@ -1,5 +1,21 @@
 [
   {
+    "id": "greenhouse:mongodb:8462947",
+    "company": "MongoDB",
+    "title": "2027 - Tax Intern, New York City",
+    "location": "New York City",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
+    "seen_at": "2026-12-08T16:12:43+00:00"
+  },
+  {
+    "id": "greenhouse:mongodb:8462940",
+    "company": "MongoDB",
+    "title": "2027 - AI and People Transformation Intern, NYC",
+    "location": "New York City",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+    "seen_at": "2026-12-08T16:12:43+00:00"
+  },
+  {
     "id": "workday:nvidia:/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999",
     "company": "NVIDIA",
     "title": "Developer Technology Engineer, Compute Compression and Data Processing \u2013 New College Grad 2027",
